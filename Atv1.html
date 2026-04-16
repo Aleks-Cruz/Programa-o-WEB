@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+
+<form>
+    <h1>Formulário</h1>
+
+    <fieldset>
+        <legend>Dados pessoais</legend>
+
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome"><br><br>
+
+        <label for="endereco">Endereço:</label>
+        <input type="text" name="endereco" id="endereco"><br><br>
+
+        <label for="cidade">Cidade:</label>
+        <input type="text" name="cidade" id="cidade"><br><br>
+
+        <label for="estado">Estado:</label>
+        <select name="estado" id="estado">
+            <option value="SP">rio grande do norte</option>
+            <option value="MG">para</option>
+            <option value="RJ">rio grande do sul</option>
+            <option value="BA">acre</option>
+        </select><br><br>
+    </fieldset>
+    <br>
+    <fieldset>
+  
+        <legend>Dados Profissionais</legend><br>
+        <label>Natureza do Cargo:</label><br>
+
+        <input type="radio" id="gerencia" name="cargo" value="gerencia">
+        <label for="Gerencia">Gerencia</label>
+        <input type="radio" id="Financeiro" name="cargo" value="Financeiro">
+        <label for="Financeiro">Financeiro</label>
+        <input type="radio" id="Recepção" name="cargo" value="Recepção">
+        <label for="Recepção">Recepção</label>
+        <input type="radio" id="Administrativo" name="cargo" value="Administrativo">
+        <label for="Administrativo">Administrativo</label>
+        <input type="radio" id="Juridico" name="cargo" value="Juridico">
+        <label for="radio">Juridico</label>
+
+        <br><br>
+
+        <label>Área de interesse:</label><br>
+
+        <input type="checkbox" id="computacao" name="interesse" value="Computação">
+        <label for="computacao">Computação</label>
+
+        <input type="checkbox" id="biologia" name="interesse" value="Biologia">
+        <label for="biologia">Biologia</label>
+
+        <input type="checkbox" id="meioambiente" name="interesse" value="Meio Ambiente">
+        <label for="meioambiente">Meio Ambiente</label>
+
+        <input type="checkbox" id="engenharia" name="interesse" value="Engenharia">
+        <label for="engenharia">Engenharia</label>
+
+        <input type="checkbox" id="historia" name="interesse" value="História">
+        <label for="historia">História</label>
+
+        <br><br>
+
+        <label for="curriculo">Mini-currículo:</label><br>
+        <textarea name="curriculo" id="curriculo" rows="5" cols="40"></textarea>
+    </fieldset>
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpar">
+</form>
+
+
+
+
+</body>
+</html>
